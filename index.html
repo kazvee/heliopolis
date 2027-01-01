@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang='en'>
+
+<head>
+  <meta charset='UTF-8' />
+  <link rel="icon" href="/heliopolis/favicon.ico" type="image/x-icon">
+  <link rel="icon" type="image/png" sizes="16x16" href="/heliopolis/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/heliopolis/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/heliopolis/favicon-96.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/heliopolis/favicon-120.png">
+  <meta name='viewport' content='width=device-width, initial-scale=1.0' />
+  <title>Heliopolis</title>
+  <script type="module" crossorigin src="/heliopolis/assets/index-DdLN7_2v.js"></script>
+  <link rel="stylesheet" crossorigin href="/heliopolis/assets/index-BBatT-r7.css">
+</head>
+
+<body>
+  <div id='app'>
+    <a id='info-link'>What is this site?</a>
+    <div id='ui'>
+      <div id='logo-container'>
+        <a href='https://heliohost.org/' target='_blank'>
+          <img src='logo.png' alt='HelioHost Logo Banner' id='logo'>
+        </a>
+      </div>
+      <p class='note'>Click / Tap to move around</p>
+      <div id='textbox-container'>
+        <div id='textbox'>
+          <p id='dialogue' class='ui-text'></p>
+          <div class='btn-container'>
+            <button id='close' class='ui-close-btn'>Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <canvas id='game'></canvas>
+  </div>
+  <div id='info-overlay'></div>
+  <div id='info-popup'>
+    <h2>About Heliopolis</h2>
+    <p>This is an independent fan-created platform where visitors can learn more about <a href='https://heliohost.org/' target='_blank'>HelioHost</a>.</p>
+    <p>Information is sourced from the <a href='https://wiki.helionet.org/' target='_blank'>HelioHost Wiki</a> and the <a href='https://helionet.org/' target='_blank'>HelioNet Forum</a>.</p>
+    <p>Site built and maintained by <a href='https://wiki.helionet.org/KazVee' target='_blank'>KazVee</a>.<p>HelioHost banner by <a href='https://helionet.org/index/topic/28401-put-our-banner-on-your-site/page/3/#findComment-252547' target='_blank'>realvanyek</a>.</p>
+    <button id='info-popup-close-btn'>Close</button>
+  </div>
+  <script>
+    const infoLink = document.getElementById('info-link');
+    const infoPopup = document.getElementById('info-popup');
+    const infoOverlay = document.getElementById('info-overlay');
+    const closePopupBtn = document.getElementById('info-popup-close-btn');
+
+    infoLink.addEventListener('click', () => {
+      infoPopup.style.display = 'block';
+      infoOverlay.style.display = 'block';
+    });
+
+    closePopupBtn.addEventListener('click', () => {
+      infoPopup.style.display = 'none';
+      infoOverlay.style.display = 'none';
+    });
+
+    infoOverlay.addEventListener('click', (event) => {
+      event.stopPropagation();
+    });
+  </script>
+</body>
+
+</html>
