@@ -1,6 +1,6 @@
 # Heliopolis ☀️
 
-⚠️ Project Status
+## ⚠️ Project Status
 
 This project is preserved as a portfolio demonstration and is no longer actively maintained or developed.
 
