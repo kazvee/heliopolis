@@ -1,6 +1,10 @@
 # Heliopolis ☀️
 
-✨ [LIVE DEMO](https://heliopolis.helioho.st/) ✨
+⚠️ Project Status
+
+This project is preserved as a portfolio demonstration and is no longer actively maintained or developed.
+
+✨ [LIVE DEMO](https://kazvee.github.io/heliopolis/) ✨
 
 Heliopolis is a fan-created platform where you can learn more about [HelioHost](https://heliohost.org/) and their mission to provide full-featured web hosting services for free.
 
